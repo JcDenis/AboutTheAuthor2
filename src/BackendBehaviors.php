@@ -56,19 +56,19 @@ class BackendBehaviors
                             ->items([
                                 (new Para())
                                     ->items([
-                                        (new Checkbox(My::id() . 'post_signature', (bool) !$blog_settings->get(My::id())->get('disable_post_signature')))
+                                        (new Checkbox(My::id() . 'post_signature', !$blog_settings->get(My::id())->get('disable_post_signature')))
                                             ->value(1)
                                             ->label(new Label(__('Enable users signatures to the end of entries'), Label::IL_FT)),
                                     ]),
                                 (new Para())
                                     ->items([
-                                        (new Checkbox(My::id() . 'comment_signature', (bool) !$blog_settings->get(My::id())->get('disable_comment_signature')))
+                                        (new Checkbox(My::id() . 'comment_signature', !$blog_settings->get(My::id())->get('disable_comment_signature')))
                                             ->value(1)
                                             ->label(new Label(__('Enable users signatures to the end of comments'), Label::IL_FT)),
                                     ]),
                                 (new Para())
                                     ->items([
-                                        (new Checkbox(My::id() . 'css', (bool) !$blog_settings->get(My::id())->get('disable_css')))
+                                        (new Checkbox(My::id() . 'css', !$blog_settings->get(My::id())->get('disable_css')))
                                             ->value(1)
                                             ->label(new Label(__('Enable default CSS'), Label::IL_FT)),
                                     ]),
