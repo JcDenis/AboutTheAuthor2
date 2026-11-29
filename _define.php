@@ -26,7 +26,7 @@ $this->registerModule(
     [
         'requires'    => [
             ['core', '2.39'],
-            //['FrontendSession', '0.30'], // optional
+            ['FrontendSession', '0.46'], // display name is changed by FrontendSession
             //['commentsWikibar', '7.5'], // optional
             //['legacyMarkdown', '7.8'], // optional
         ],

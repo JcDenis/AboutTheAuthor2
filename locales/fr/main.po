@@ -39,9 +39,6 @@ msgid "Show author comments count"
 msgstr "Afficher le nombre de commentaires de l'auteur"
 
 #: src/BackendBehaviors.php:95
-msgid "Disable user to change his displayname"
-msgstr "Désactiver le changement de pseudo de l'utilisateur"
-
 #: src/BackendBehaviors.php:150
 #: src/FrontendBehaviors.php:166
 msgid "Signature block:"

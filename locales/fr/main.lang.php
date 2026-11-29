@@ -17,7 +17,6 @@ L10n::$locales['Enable users signatures to the end of comments'] = 'Activer les 
 L10n::$locales['Enable default CSS'] = 'Activer la feuille de style par défaut';
 L10n::$locales['Show author entries count'] = 'Afficher le nombre de billets de l\'auteur';
 L10n::$locales['Show author comments count'] = 'Afficher le nombre de commentaires de l\'auteur';
-L10n::$locales['Disable user to change his displayname'] = 'Désactiver le changement de pseudo de l\'utilisateur';
 L10n::$locales['Signature block:'] = 'Bloc de signature :';
 L10n::$locales['About the author'] = 'A propos de l\'auteur';
 L10n::$locales['one entry'] = [
