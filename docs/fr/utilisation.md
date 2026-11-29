@@ -18,7 +18,7 @@ AboutTheAuthor2 a besoin du plugin **commentsWikibar** (la Wikibarre). Sans lui,
 
 Installez-le, puis allez dans le menu *Plugins*, cliquez sur *Wikibarre* et cochez *Activer la Wikibarre*.
 
-Le plugin **FrontendSession** est facultatif. Il permet aux auteurs de modifier leur signature depuis le blog public.
+Il a aussi besoin du plugin **FrontendSession** (version 0.46 ou plus). Il permet aux auteurs de modifier leur signature depuis le blog public.
 
 ## Régler le plugin pour le blog
 
@@ -33,7 +33,6 @@ Les options :
 * *Activer la feuille de style par default* : une mise en forme simple, utilisée seulement avec les thèmes du jeu de templates « dotty ».
 * *Afficher le nombre de billets de l'auteur*.
 * *Afficher le nombre de commentaires de l'auteur*.
-* *Désactiver le changement de pseudo de l'utilisateur* : empêche les auteurs de changer leur pseudo depuis le blog public.
 
 Enregistrez avec le bouton en bas de la page.
 
@@ -51,15 +50,14 @@ Un super administrateur peut aussi écrire la signature d'un autre utilisateur, 
 
 ## Modifier sa signature depuis le blog public
 
-Si FrontendSession est activé, un auteur connecté sur le blog public peut modifier son profil. Il voit, dans le bloc *Profil* de la page de son compte :
+Un auteur connecté sur le blog public peut modifier son profil. Il voit, dans le bloc *Profil* ajouté par AboutTheAuthor2 sur la page de son compte :
 
-* *Pseudonyme* : trois caractères minimum, avec des lettres, des chiffres, des points, des tirets ou des tirets bas. Si le pseudo n'est pas valide, l'ancien est conservé ;
 * *URL de votre site* ;
 * *Bloc de signature* : 250 caractères au maximum.
 
 ![Profil sur le blog public](img/profil-public.png)
 
-Le pseudonyme n'est pas proposé si vous avez coché *Désactiver le changement de pseudo de l'utilisateur*.
+Le pseudonyme, le prénom et le nom se modifient dans l'autre bloc *Profil*, celui de FrontendSession (voir le [guide de FrontendSession](https://github.com/JcDenis/FrontendSession/blob/master/docs/fr/utilisation.md)).
 
 ## Ce que voient les visiteurs
 

@@ -18,12 +18,12 @@ A [user guide in French](https://github.com/JcDenis/AboutTheAuthor2/blob/master/
 
 * Dotclear 2.39
 * PHP 8.1+
+* Plugin FrontendSession 0.46+, to let users edit their profile on frontend
 * Dotclear admin permission for configuration
 
 Better with these plugins :
 
 * Plugin commentsWikibar, required to edit and show users signatures after entries and comments
-* Plugin FrontendSession, to let users edit their profile on frontend
 
 ## USAGE
 
