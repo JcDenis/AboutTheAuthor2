@@ -30,7 +30,7 @@ Required Dotclear and PHP versions: see `_define.php`.
 
 ## Pitfalls
 
-* None recorded yet: add here the traps met while working on the module.
+* The display name is changed by FrontendSession only (with its optional super admin validation): never add it back to the frontend profile form of this module.
 
 ## Testing
 
