@@ -89,7 +89,7 @@ class FrontendBehaviors
      */
     public static function FrontendSessionAction(string $action): void
     {
-        if ($action == My::id() && App::auth()->userID() != '') {
+        if ($action === My::id() && App::auth()->userID() != '') {
             $user_url = $_POST[My::id() . '_url'];
             if (!is_string($user_url)) {
                 $user_url = '';
