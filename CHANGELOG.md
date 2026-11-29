@@ -1,6 +1,6 @@
 AboutTheAuthor2 0.13 - 2026.11.29
 ===========================================================
-* [change] Display name is changed by plugin FrontendSession only, which is now required (0.46+)
+* [change] Display name is changed by plugin FrontendSession only (optional, 0.46+ if installed)
 * [docs] Display name and FrontendSession requirement in user guide
 * [refactor] Apply Rector suggestions
 
