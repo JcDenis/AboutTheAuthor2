@@ -18,7 +18,7 @@ AboutTheAuthor2 a besoin du plugin **commentsWikibar** (la Wikibarre). Sans lui,
 
 Installez-le, puis allez dans le menu *Plugins*, cliquez sur *Wikibarre* et cochez *Activer la Wikibarre*.
 
-Il a aussi besoin du plugin **FrontendSession** (version 0.46 ou plus). Il permet aux auteurs de modifier leur signature depuis le blog public.
+Le plugin **FrontendSession** est facultatif (version 0.46 ou plus s'il est installé). Il permet aux auteurs de modifier leur signature depuis le blog public.
 
 ## Régler le plugin pour le blog
 
@@ -50,7 +50,7 @@ Un super administrateur peut aussi écrire la signature d'un autre utilisateur, 
 
 ## Modifier sa signature depuis le blog public
 
-Un auteur connecté sur le blog public peut modifier son profil. Il voit, dans le bloc *Profil* ajouté par AboutTheAuthor2 sur la page de son compte :
+Si FrontendSession est activé, un auteur connecté sur le blog public peut modifier son profil. Il voit, dans le bloc *Profil* ajouté par AboutTheAuthor2 sur la page de son compte :
 
 * *URL de votre site* ;
 * *Bloc de signature* : 250 caractères au maximum.
