@@ -1,3 +1,9 @@
+AboutTheAuthor2 0.13 - 2026.11.29
+===========================================================
+* [change] Display name is changed by plugin FrontendSession only, which is now required (0.46+)
+* [docs] Display name and FrontendSession requirement in user guide
+* [refactor] Apply Rector suggestions
+
 AboutTheAuthor2 0.12 - 2026.11.15
 ===========================================================
 * [fix] Setting "Disable user to change his displayname" was never saved
