@@ -1,3 +1,7 @@
+AboutTheAuthor2 0.14 - 2026.12.14
+===========================================================
+* [fix] Do not load commentsWikibar scripts twice, add fields with its behavior commentsWikibarFields (9.3+)
+
 AboutTheAuthor2 0.13 - 2026.11.29
 ===========================================================
 * [change] Display name is changed by plugin FrontendSession only (optional, 0.46+ if installed)
