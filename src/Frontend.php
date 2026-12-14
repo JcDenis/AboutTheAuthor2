@@ -32,6 +32,7 @@ class Frontend
         App::behavior()->addBehaviors([
             'initWidgets'                       => Widgets::initWidgets(...),
             'initCommentsWikibar'               => FrontendBehaviors::initCommentsWikibar(...),
+            'commentsWikibarFields'             => PluginCommentsWikibar::commentsWikibarFields(...),
             'publicHeadContent'                 => FrontendBehaviors::publicHeadContent(...),
             'publicEntryAfterContent'           => FrontendBehaviors::publicEntryAfterContent(...),
             'publicCommentAfterContent'         => FrontendBehaviors::publicCommentAfterContent(...),

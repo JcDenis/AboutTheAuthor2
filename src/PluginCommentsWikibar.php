@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace Dotclear\Plugin\AboutTheAuthor2;
 
+use ArrayObject;
 use Dotclear\App;
 use Dotclear\Plugin\commentsWikibar\My as Wikibar;
-use Dotclear\Plugin\commentsWikibar\FrontendBehaviors as WikibarHelper;
 
 /**
  * @brief       AboutTheAuthor2 module frontend behaviors.
@@ -18,11 +18,15 @@ use Dotclear\Plugin\commentsWikibar\FrontendBehaviors as WikibarHelper;
 class PluginCommentsWikibar
 {
     /**
-     * Load JS and CSS and add wiki bar.
+     * Add signature field of session page to wiki bar (commentsWikibar 9.3+).
+     *
+     * @param   ArrayObject<int, string>    $fields
      */
-    public static function headContent(): void
+    public static function commentsWikibarFields(ArrayObject $fields): void
     {
-        WikibarHelper::publicHeadContentHelper(My::id() . '_signature');
+        if (self::hasWikiSyntax() && App::url()->isType('FrontendSession')) {
+            $fields->append(My::id() . '_signature');
+        }
     }
 
     /**

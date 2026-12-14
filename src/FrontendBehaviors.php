@@ -38,7 +38,7 @@ class FrontendBehaviors
     }
 
     /**
-     * Load JS and CSS and add wiki bar to session signature form.
+     * Load CSS.
      */
     public static function publicHeadContent(): void
     {
@@ -46,11 +46,6 @@ class FrontendBehaviors
         $tplset = App::themes()->moduleInfo(App::blog()->settings()->get('system')->getStr('theme', false), 'tplset');
         if (!My::settings()->getBool('disable_css', false) && $tplset === 'dotty') {
             echo My::cssLoad('frontend-' . $tplset);
-        }
-
-        // JS for wikibar
-        if (PluginCommentsWikibar::hasWikiSyntax() &&  App::url()->isType('FrontendSession')) {
-            PluginCommentsWikibar::headContent();
         }
     }
 
