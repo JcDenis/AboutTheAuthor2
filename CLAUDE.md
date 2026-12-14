@@ -26,7 +26,7 @@ Required Dotclear and PHP versions: see `_define.php`.
 * `src/PluginCommentsWikibar.php`: module frontend behaviors.
 * `src/Widgets.php`: widgets definition and rendering.
 * `js/`: `backend.js`.
-* Behaviors used: `initWidgets`, `adminPageHTMLHead`, `adminBlogPreferencesFormV2`, `adminBeforeBlogSettingsUpdate`, `adminPreferencesFormV2`, `adminUserForm`, `adminAfterUserCreate`, `adminAfterUserUpdate`, `adminBeforeUserOptionsUpdate`, `initCommentsWikibar`, `publicHeadContent`, `publicEntryAfterContent`, `publicCommentAfterContent`.
+* Behaviors used: `initWidgets`, `adminPageHTMLHead`, `adminBlogPreferencesFormV2`, `adminBeforeBlogSettingsUpdate`, `adminPreferencesFormV2`, `adminUserForm`, `adminAfterUserCreate`, `adminAfterUserUpdate`, `adminBeforeUserOptionsUpdate`, `initCommentsWikibar`, `commentsWikibarFields`, `publicHeadContent`, `publicEntryAfterContent`, `publicCommentAfterContent`.
 
 ## Pitfalls
 

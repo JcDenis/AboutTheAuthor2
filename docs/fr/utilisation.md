@@ -14,7 +14,7 @@ AboutTheAuthor2 ajoute un bloc « A propos de l'auteur » à la fin des billets 
 
 ## Avant de commencer
 
-AboutTheAuthor2 a besoin du plugin **commentsWikibar** (la Wikibarre). Sans lui, aucune signature n'est affichée ni modifiable.
+AboutTheAuthor2 a besoin du plugin **commentsWikibar** 9.3 ou plus récent (la Wikibarre). Sans lui, aucune signature n'est affichée ni modifiable.
 
 Installez-le, puis allez dans le menu *Plugins*, cliquez sur *Wikibarre* et cochez *Activer la Wikibarre*.
 

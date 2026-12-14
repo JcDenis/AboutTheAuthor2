@@ -22,7 +22,7 @@ A [user guide in French](https://github.com/JcDenis/AboutTheAuthor2/blob/master/
 
 Better with these plugins :
 
-* Plugin commentsWikibar, required to edit and show users signatures after entries and comments
+* Plugin commentsWikibar 9.3+, required to edit and show users signatures after entries and comments
 * Plugin FrontendSession 0.46+, to let users edit their profile on frontend
 
 ## USAGE
