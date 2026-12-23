@@ -1,3 +1,8 @@
+AboutTheAuthor2 0.16 - 2026.12.23
+===========================================================
+* [fix] Widget follows its signature option, only published entries and comments are counted
+* [refactor] Apply Rector suggestions
+
 AboutTheAuthor2 0.15 - 2026.12.23
 ===========================================================
 * [fix] Cut signatures at 250 characters instead of 250 bytes (#5)
