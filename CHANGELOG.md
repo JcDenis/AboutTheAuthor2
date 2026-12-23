@@ -1,3 +1,8 @@
+AboutTheAuthor2 0.15 - 2026.12.23
+===========================================================
+* [fix] Cut signatures at 250 characters instead of 250 bytes (#5)
+* [change] Declare commentsWikibar 9.3+ as optional dependency, and warn in blog settings when signatures are not available (#4)
+
 AboutTheAuthor2 0.14 - 2026.12.14
 ===========================================================
 * [fix] Do not load commentsWikibar scripts twice, add fields with its behavior commentsWikibarFields (9.3+)
