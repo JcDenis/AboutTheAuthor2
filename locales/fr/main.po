@@ -93,3 +93,6 @@ msgstr "aucune publication"
 
 msgid "no comment"
 msgstr "aucun commentaire"
+
+msgid "Signatures can be neither edited nor displayed: they need the plugin commentsWikibar 9.3 or later, installed, enabled and active on this blog."
+msgstr "Les signatures ne peuvent être ni modifiées ni affichées : elles ont besoin du plugin commentsWikibar 9.3 ou plus récent, installé, activé et en service sur ce blog."

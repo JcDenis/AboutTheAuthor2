@@ -36,3 +36,4 @@ L10n::$locales['Show user signature'] = 'Afficher la signature de l\'auteur';
 L10n::$locales['Save'] = 'Enregistrer';
 L10n::$locales['no entry'] = 'aucune publication';
 L10n::$locales['no comment'] = 'aucun commentaire';
+L10n::$locales['Signatures can be neither edited nor displayed: they need the plugin commentsWikibar 9.3 or later, installed, enabled and active on this blog.'] = 'Les signatures ne peuvent être ni modifiées ni affichées : elles ont besoin du plugin commentsWikibar 9.3 ou plus récent, installé, activé et en service sur ce blog.';

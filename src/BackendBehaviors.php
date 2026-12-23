@@ -6,7 +6,7 @@ namespace Dotclear\Plugin\AboutTheAuthor2;
 
 use Dotclear\App;
 use Dotclear\Database\{ Cursor, MetaRecord };
-use Dotclear\Helper\Html\Form\{ Checkbox, Div, Fieldset, Img, Label, Legend, Para, Textarea };
+use Dotclear\Helper\Html\Form\{ Checkbox, Div, Fieldset, Img, Label, Legend, None, Note, Para, Textarea };
 use Dotclear\Helper\Html\Html;
 use Dotclear\Interface\Core\BlogSettingsInterface;
 
@@ -48,6 +48,9 @@ class BackendBehaviors
         echo (new Fieldset(My::id() . '_params'))
             ->legend(new Legend((new Img(My::icons()[0]))->class('icon-small')->render() . ' ' . My::name()))
             ->items([
+                PluginCommentsWikibar::hasWikiSyntax() ? new None() : (new Note())
+                    ->class('warning')
+                    ->text(__('Signatures can be neither edited nor displayed: they need the plugin commentsWikibar 9.3 or later, installed, enabled and active on this blog.')),
                 (new Div())
                     ->class('two-cols')
                     ->items([

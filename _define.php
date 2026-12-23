@@ -27,7 +27,7 @@ $this->registerModule(
         'requires'    => [
             ['core', '2.39'],
             ['FrontendSession?', '0.46'], // optional, but display name is changed by FrontendSession 0.46+
-            //['commentsWikibar', '7.5'], // optional
+            ['commentsWikibar?', '9.3'], // optional, but required to edit and show signatures
             //['legacyMarkdown', '7.8'], // optional
         ],
         'settings'    => [
