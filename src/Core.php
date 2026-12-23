@@ -75,7 +75,7 @@ class Core
             $items[] = (new Text('', implode(', ', $count)));
         }
 
-        if (($res = self::getSignature($user_email)) != '') {
+        if (($res = self::getSignature($user_email)) !== '') {
             $items[] = (new Text('', $res));
         }
         if ($items === []) {
