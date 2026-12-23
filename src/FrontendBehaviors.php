@@ -110,7 +110,7 @@ class FrontendBehaviors
                 if (PluginCommentsWikibar::hasWikiSyntax()) {
                     App::auth()->prefs()->get(My::id())->put(
                         'user_signature',
-                        substr($user_signature, 0, Core::SIGNATURE_MAX_LENGTH),
+                        mb_substr($user_signature, 0, Core::SIGNATURE_MAX_LENGTH),
                         'string',
                         'user signature',
                         true,
