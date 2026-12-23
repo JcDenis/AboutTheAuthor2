@@ -89,9 +89,9 @@ class Widgets
             $count = (new Ul())->items($li)->render();
         }
  
-        $signature = Core::getSignature($user_email);
+        $signature = $w->get('show_signature') ? Core::getSignature($user_email) : '';
 
-        return $signature === '' ? '' : $w->renderDiv(
+        return $count . $signature === '' ? '' : $w->renderDiv(
             (bool) $w->get('content_only'),
             My::id() . (is_string($w->get('class')) ? ' ' . $w->get('class') : ''),
             '',

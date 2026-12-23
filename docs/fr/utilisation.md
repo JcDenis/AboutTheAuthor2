@@ -91,12 +91,12 @@ Allez dans la page *Widgets* et ajoutez *A propos de l'auteur* au volet de votre
 
 ![Réglages du widget](img/widget-reglages.png)
 
-Le widget n'apparaît que sur les pages qui affichent un billet, et seulement si l'auteur a une signature.
+Le widget n'apparaît que sur les pages qui affichent un billet, et seulement s'il a quelque chose à montrer : la signature de l'auteur ou un des deux nombres.
 
 ![Le widget](img/public-widget.png)
 
 ## À savoir
 
 * La signature est mise en forme avec la syntaxe wiki, ou avec Markdown si votre blog utilise Markdown pour les commentaires. Pour profiter de toute la syntaxe wiki, cochez *Autoriser la syntaxe wiki pour les commentaires* dans les paramètres du blog. Sinon, seule la syntaxe wiki simple est comprise.
-* Les nombres de billets et de commentaires sont ceux du blog courant, comptés par adresse e-mail.
+* Les nombres de billets et de commentaires sont ceux du blog courant, comptés par adresse e-mail. Seuls les billets et les commentaires publiés sont comptés.
 * Les rétroliens (trackbacks) n'affichent jamais de signature.

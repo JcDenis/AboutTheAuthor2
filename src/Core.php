@@ -158,6 +158,7 @@ class Core
                 )
                 ->where('U.user_email = ' . $sql->quote($user_email))
                 ->and('P.blog_id = ' . $sql->quote(App::blog()->id()))
+                ->and('P.post_status = ' . App::status()->post()::PUBLISHED)
                 ->select();
 
             $nb = is_null($rs) ? 0 : $rs->cardinal();
@@ -192,6 +193,8 @@ class Core
                 )
                 ->where('C.comment_email = ' . $sql->quote($user_email))
                 ->and('P.blog_id = ' . $sql->quote(App::blog()->id()))
+                ->and('P.post_status = ' . App::status()->post()::PUBLISHED)
+                ->and('C.comment_status = ' . App::status()->comment()::PUBLISHED)
                 ->select();
 
             $nb = is_null($rs) ? 0 : $rs->intField('0');
